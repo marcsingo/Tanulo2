@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Tanulo2.AppHost/Tanulo2.AppHost.csproj" />
+  <Project Path="Tanulo2.Bll/Tanulo2.Bll.csproj" />
+  <Project Path="Tanulo2.Dal/Tanulo2.Dal.csproj" />
+  <Project Path="Tanulo2.ServiceDefaults/Tanulo2.ServiceDefaults.csproj" />
+  <Project Path="Tanulo2/Tanulo2.ApiService.csproj" />
+</Solution>

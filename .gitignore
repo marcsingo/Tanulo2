@@ -1,0 +1,54 @@
+# ── Build kimenetek ──────────────────────────────────────────────────────────
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+
+# ── Visual Studio ─────────────────────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vbproj.user
+
+# ── .NET / NuGet ─────────────────────────────────────────────────────────────
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+packages/
+
+# ── Futásidejű fájlok ────────────────────────────────────────────────────────
+*.log
+log.txt
+exception.txt
+*.tmp
+
+# ── Titkos adatok — SOHA nem kerülhetnek a repóba ────────────────────────────
+.env
+.env.*
+!.env.example
+client_secret*.json
+appsettings.Production.json
+appsettings.Secrets.json
+**/appsettings.local.json
+
+# ── Banki kivonatok, személyes adatok ────────────────────────────────────────
+account-statement*.csv
+*.bank.csv
+
+# ── Docker ───────────────────────────────────────────────────────────────────
+# docker-compose.override.yml tartalmazza a helyi jelszavakat, nem kerül fel
+docker-compose.override.yml
+
+# ── Tesztek ──────────────────────────────────────────────────────────────────
+TestResults/
+*.trx
+
+# ── Egyéb ────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+pontok
+backend.openapi.txt
